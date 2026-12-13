@@ -1,0 +1,1 @@
+const r="snakie://virtual",i="Virtual board",o="Virtual board";function s(a){return a===r}const t="webserial://pick";function n(a){return!!a&&!s(a)&&a!==t}export{r as V,t as W,o as a,i as b,n as c,s as i};
